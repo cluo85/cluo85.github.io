@@ -293,3 +293,36 @@ a {
         white-space: normal;
     }
 }
+
+/* 语言切换条（多语言隐私/协议页通用） */
+.lang-switch {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: -20px 0 30px;
+}
+
+.lang-switch a {
+    display: inline-block;
+    padding: 5px 12px;
+    border: 1px solid #dfe3ee;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    color: #4a5167;
+    text-decoration: none;
+    background: #fff;
+    transition: border-color .2s, color .2s, background .2s;
+}
+
+.lang-switch a:hover {
+    border-color: #3498db;
+    color: #3498db;
+}
+
+.lang-switch a.active {
+    background: #3498db;
+    border-color: #3498db;
+    color: #fff;
+    font-weight: 600;
+}
